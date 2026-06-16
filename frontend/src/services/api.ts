@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // The Flask backend runs on localhost:5000
-const API_BASE_URL = 'http://localhost:5000';
+const API_BASE_URL = 'https://studentplacementpred.vercel.app/';
 
 export interface StudentProfile {
   cgpa: number;
