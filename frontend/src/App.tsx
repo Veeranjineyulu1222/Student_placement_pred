@@ -33,6 +33,7 @@ export default function App() {
         <main className="flex-grow bg-slate-50/50 dark:bg-slate-950/45">
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/dashboard" element={<Home />} />
             <Route
               path="/placement"
               element={
